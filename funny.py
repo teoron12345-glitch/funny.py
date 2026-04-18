@@ -57,7 +57,7 @@ st.set_page_config(page_title="Tabla de Verdad 0/1", page_icon="🤖")
 # --- AQUÍ SE AGREGA LA IMAGEN ---
 try:
     # Intentamos cargar la imagen. Si no existe, no detiene el programa.
-    st.image("meme.png", width=400) 
+    st.image("meme.png", width=200) 
 except:
     st.warning("⚠️ No se encontró el archivo 'meme.png'. Asegúrate de guardarlo en la misma carpeta.")
 
